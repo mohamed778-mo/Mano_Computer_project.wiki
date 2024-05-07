@@ -1,4 +1,2 @@
-# Hello world 
-
-
-![WhRWesAJxxr6LXjW2zX53f02fb7iocHBdOKVcRi2ghQ](https://github.com/mohamed778-mo/Mano_Computer_project/assets/137796091/e15af4c4-fbfd-454a-ae1c-e28a2214ca4a)
+# Hello world
+![COMPUTER](https://github.com/mohamed778-mo/Mano_Computer_project/assets/137796091/fc89b1c8-8076-4515-b653-73b23b17d814)
